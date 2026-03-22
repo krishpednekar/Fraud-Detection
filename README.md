@@ -50,7 +50,7 @@ Due to GitHub file size limitations (100MB), the dataset is not included in this
 ### Download Dataset
 
 Download from the link below:
-[PASTE YOUR DATASET LINK HERE]
+[https://www.kaggle.com/datasets/amanalisiddiqui/fraud-detection-dataset?resource=download]
 
 ### Setup Instructions
 
